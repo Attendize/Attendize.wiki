@@ -1,8 +1,8 @@
-> These docs still heavily under construction so excuse the inevitable spelling mistakes etc. 
+> These docs are still heavily under construction so excuse the inevitable spelling mistakes etc. 
 
 # Requirements
 
-Attendize doesn't require anything exotic to run, however, it hasn't bee tested on Windows machines (but there's mo reason it shouldn't workk).
+Attendize doesn't require anything exotic to run, however, it hasn't been tested on Windows machines (but there's no reason it shouldn't work).
 
 * PHP >= 5.5.9
 * OpenSSL PHP Extension
@@ -17,7 +17,7 @@ Attendize doesn't require anything exotic to run, however, it hasn't bee tested 
 
 ## Install using the web installer
 ### Step 1
-Download the Zip from here.
+Download the latest install Zip from [here](https://github.com/Attendize/Attendize/releases)
 
 ### Step 2
 Upload the files to your web server.
