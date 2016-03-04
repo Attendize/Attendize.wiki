@@ -30,6 +30,7 @@ Make sure the following files/folders are writable:
 * Storage/logs/
 * Storage/cache/
 * .env
+
 ### Step 4
 Create a database.
 
