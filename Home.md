@@ -46,8 +46,12 @@ Enter your database and mail settings and then click install.
 `cd attendize`
 
 `cp .env.example .env`
+
 `vi .env #Set the database and mail settings etc.`
+
 `php aritisan migrate #Create the database tables`
+
 `php artisan db:seed #Seed the initial data`
+
 
 You should now be able to navigate to **your-site.com/signup** where you can set up your user account.
