@@ -1,1 +1,1 @@
-### See: [https://www.attendize.com/documentation.php#](https://www.attendize.com/#)
+### See: [https://www.attendize.com](https://www.attendize.com/#)
